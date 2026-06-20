@@ -9,7 +9,7 @@ def main():
     # Demo
     dab = DAB_PRE()
     encrypted = dab.encrypt("Sample EHR data for patient 123")
-    print("Encrypted:", encrypted[:100] + "...")
+    print("Encrypted:", str(encrypted[:100]) + "...")
     
     ipfs = IPFSClient()
     cid = ipfs.upload(encrypted)
